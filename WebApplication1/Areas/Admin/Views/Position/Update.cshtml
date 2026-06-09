@@ -1,0 +1,12 @@
+﻿@using WebApplication1.Areas.Admin.ViewModels.Position
+@model UpdatePositionVM
+<form asp-controller="Position" asp-action="Update">
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Name</label>
+        <input type="text" asp-for="@Model.Name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+        <span asp-validation-for="@Model.Name"></span>
+
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
